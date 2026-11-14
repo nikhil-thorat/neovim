@@ -25,6 +25,7 @@ return {
 			typescriptreact = { "prettierd", "prettier", stop_after_first = true },
 			haskell = { "fourmolu" },
 			["_"] = { "trim_whitespace" },
+			rust = { "rustfmt" },
 		},
 		formatters = {
 			shfmt = {
