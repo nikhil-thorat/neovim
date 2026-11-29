@@ -29,7 +29,6 @@ hl("WinSeparator", { fg = colors.dark_gray, bg = colors.bg })
 hl("Search", { fg = colors.bg, bg = colors.dark_gray })
 hl("IncSearch", { fg = colors.bg, bg = colors.black })
 
--- Syntax
 hl("Delimiter", { fg = colors.dark_gray })
 hl("@punctuation.bracket", { fg = colors.dark_gray })
 hl("@punctuation.delimiter", { fg = colors.dark_gray })
@@ -54,6 +53,12 @@ hl("@property", { fg = colors.gray })
 hl("@parameter", { fg = colors.dark_gray })
 hl("@field", { fg = colors.gray })
 hl("@module", { fg = colors.fg })
+
+hl("Pmenu", { bg = colors.selection, fg = colors.fg })
+hl("PmenuSel", { bg = colors.fg, fg = colors.selection, bold = true })
+hl("PmenuSbar", { bg = colors.selection })
+hl("PmenuThumb", { bg = colors.fg })
+hl("NeoTreeCursorLine", { bg = colors.selection, fg = colors.fg })
 
 hl("NeoTreeNormal", { fg = colors.fg, bg = colors.bg })
 hl("NeoTreeDirectoryIcon", { fg = colors.dark_gray })
